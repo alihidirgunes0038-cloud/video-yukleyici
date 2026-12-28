@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Video Yükleyici</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <strong><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2449e7"/><path d="M12 9 23 16 12 23Z" fill="white"/></svg>Video Yükleyici</strong>
+      <span>Yerel</span>
+    </header>
+    <h1>Video yükle</h1>
+    <p>Videon bu bilgisayardaki <code>uploads/</code> klasörüne kaydedilir.</p>
+    <form>
+      <label id="drop" for="file">
+        <svg width="96" height="84" viewBox="0 0 96 84" aria-hidden="true">
+          <g transform="rotate(-11 40 36)">
+            <rect x="7" y="13" width="66" height="50" rx="10" fill="#96afff"/>
+            <path d="M14 20h49" stroke="#fff" stroke-width="4" stroke-dasharray="6 5"/>
+          </g>
+          <rect x="19" y="23" width="67" height="51" rx="11" fill="#2449e7" stroke="#f6f8ff" stroke-width="3"/>
+          <path d="M46 38v21l17-10.5z" fill="white"/>
+        </svg>
+        <b id="name">Videoyu buraya sürükle</b>
+        <small id="details">MP4, WebM veya MOV · En fazla 500 MiB</small>
+        <span id="choose">Dosya seç</span>
+        <input type="file" id="file" accept=".mp4,.webm,.mov">
+      </label>
+      <progress hidden max="100" value="0" aria-label="Yükleme ilerlemesi"></progress>
+      <div id="status" role="status"></div>
+      <button hidden type="submit">Yükle</button>
+    </form>
+  </main>
+</body>
+</html>
